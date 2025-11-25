@@ -1,0 +1,12 @@
+{
+  "name": "HotMonkey Token",
+  "symbol": "HMT",
+  "description": "Utility-token for demo purposes in TON testnet, themed around a cyber monkey.",
+  "image": "https://raw.githubusercontent.com/JSwhiz/ton-jetton-lab5-assets/main/jetton_logo.png",
+  "decimals": 9,
+  "interfaces": ["jetton"],
+  "social": {
+    "website": "https://jswhiz.github.io",
+    "telegram": "@official_kda"
+  }
+}
